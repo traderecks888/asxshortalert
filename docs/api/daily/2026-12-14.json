@@ -1,0 +1,7419 @@
+{
+  "meta": {
+    "gross_date": "2026-12-14",
+    "asic_date": "2026-12-08"
+  },
+  "gross": [],
+  "asic": [
+    {
+      "Code": "JVLU",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 595.26,
+      "Delta_pp_num": 593.038,
+      "DeltaShares_num": 296519.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LYC",
+      "Sector": "Materials",
+      "PctShort_pp_num": 16.03588052,
+      "Delta_pp_num": -0.6154575900000019,
+      "DeltaShares_num": -6200384.032994598,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WTC",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 15.62595035,
+      "Delta_pp_num": -0.7549135999999983,
+      "DeltaShares_num": -2539115.9974583164,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DRO",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 14.05687265,
+      "Delta_pp_num": -1.4480243799999997,
+      "DeltaShares_num": -13411453.00857471,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EOS",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 13.55204105,
+      "Delta_pp_num": 0.04336222999999961,
+      "DeltaShares_num": 96135.0014014095,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LTR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 12.93680408,
+      "Delta_pp_num": -0.9183707000000005,
+      "DeltaShares_num": -29314217.95050472,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NXT",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 12.88325126,
+      "Delta_pp_num": -1.2298844899999999,
+      "DeltaShares_num": -9344082.021724552,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ZIP",
+      "Sector": "Financials",
+      "PctShort_pp_num": 12.66920457,
+      "Delta_pp_num": -0.36500181000000076,
+      "DeltaShares_num": -909555.0147237368,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PDN",
+      "Sector": "Energy",
+      "PctShort_pp_num": 12.36054676,
+      "Delta_pp_num": -1.4544492600000005,
+      "DeltaShares_num": -7518057.024358019,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LOT",
+      "Sector": "Materials",
+      "PctShort_pp_num": 12.33558004,
+      "Delta_pp_num": -4.464269250000001,
+      "DeltaShares_num": -24421576.986463353,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "4DX",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 12.07346795,
+      "Delta_pp_num": -0.6296997600000012,
+      "DeltaShares_num": -3799884.015503943,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PLS",
+      "Sector": "Materials",
+      "PctShort_pp_num": 11.49302249,
+      "Delta_pp_num": -1.7253002300000002,
+      "DeltaShares_num": -55678004.09881908,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VUL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 11.37665089,
+      "Delta_pp_num": -1.6950780299999995,
+      "DeltaShares_num": -8113672.991123073,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FLT",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 10.73629012,
+      "Delta_pp_num": -0.46278949000000047,
+      "DeltaShares_num": -934858.0018323958,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ELV",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 9.69355991,
+      "Delta_pp_num": -0.005674270000000092,
+      "DeltaShares_num": -11008.993328738958,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DYL",
+      "Sector": "Energy",
+      "PctShort_pp_num": 9.44981012,
+      "Delta_pp_num": -1.1401290199999998,
+      "DeltaShares_num": -11109869.995922863,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BOE",
+      "Sector": "Energy",
+      "PctShort_pp_num": 9.43978248,
+      "Delta_pp_num": -3.6287639699999996,
+      "DeltaShares_num": -15066688.023196056,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SLX",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 9.15555817,
+      "Delta_pp_num": -0.6779454699999992,
+      "DeltaShares_num": -1890031.9863534495,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CAT",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 9.15482535,
+      "Delta_pp_num": -0.24766221000000144,
+      "DeltaShares_num": -782551.9831338339,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CUV",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 9.01812276,
+      "Delta_pp_num": -0.12780089999999866,
+      "DeltaShares_num": -64523.001412132755,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TLX",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 9.01071087,
+      "Delta_pp_num": -1.6863357699999995,
+      "DeltaShares_num": -5739113.018433712,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CXO",
+      "Sector": "Materials",
+      "PctShort_pp_num": 8.63025774,
+      "Delta_pp_num": -0.20142161000000058,
+      "DeltaShares_num": -6519618.024135649,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CYL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 8.62547594,
+      "Delta_pp_num": -0.33992409000000023,
+      "DeltaShares_num": -897339.991910819,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ARU",
+      "Sector": "Materials",
+      "PctShort_pp_num": 8.53954518,
+      "Delta_pp_num": -0.5192200800000002,
+      "DeltaShares_num": -31540497.776379824,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BPT",
+      "Sector": "Energy",
+      "PctShort_pp_num": 8.24515706,
+      "Delta_pp_num": -1.7472525699999988,
+      "DeltaShares_num": -39860660.93473491,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GDG",
+      "Sector": "Financials",
+      "PctShort_pp_num": 8.23373419,
+      "Delta_pp_num": -0.18091292999999986,
+      "DeltaShares_num": -730019.015700005,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BMN",
+      "Sector": "Energy",
+      "PctShort_pp_num": 8.19478912,
+      "Delta_pp_num": -0.6959416300000001,
+      "DeltaShares_num": -1663933.0161692537,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DVP",
+      "Sector": "Materials",
+      "PctShort_pp_num": 8.11830703,
+      "Delta_pp_num": -0.5084614700000003,
+      "DeltaShares_num": -1677848.9969714843,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AYA",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 7.97530742,
+      "Delta_pp_num": -0.20106904000000014,
+      "DeltaShares_num": -330604.9902458675,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IPX",
+      "Sector": "Materials",
+      "PctShort_pp_num": 7.92273131,
+      "Delta_pp_num": -0.9386731400000006,
+      "DeltaShares_num": -3400846.0152491555,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LLC",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 7.91381506,
+      "Delta_pp_num": -0.5746305299999994,
+      "DeltaShares_num": -3972994.00761953,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CIA",
+      "Sector": "Materials",
+      "PctShort_pp_num": 7.79387946,
+      "Delta_pp_num": -0.14292515999999988,
+      "DeltaShares_num": -800447.9593435749,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RIO",
+      "Sector": "Materials",
+      "PctShort_pp_num": 7.67500453,
+      "Delta_pp_num": -1.6635672599999998,
+      "DeltaShares_num": -6185495.9818385355,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CU6",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 7.583218,
+      "Delta_pp_num": -1.3175720499999999,
+      "DeltaShares_num": -4915614.010276213,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MSB",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 7.55421884,
+      "Delta_pp_num": -0.6307741400000006,
+      "DeltaShares_num": -8208251.9621887505,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GMD",
+      "Sector": "Materials",
+      "PctShort_pp_num": 7.48385008,
+      "Delta_pp_num": -1.2886557300000003,
+      "DeltaShares_num": -25491647.948953718,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TLC",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 7.43448161,
+      "Delta_pp_num": -0.5286308100000001,
+      "DeltaShares_num": -11766114.982319683,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EDV",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 7.28387804,
+      "Delta_pp_num": -1.0894801099999993,
+      "DeltaShares_num": -19564074.037498653,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "A4N",
+      "Sector": "Materials",
+      "PctShort_pp_num": 7.2727954,
+      "Delta_pp_num": -0.53635097,
+      "DeltaShares_num": -7800047.986624613,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TWE",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 7.20345073,
+      "Delta_pp_num": -0.9600057300000007,
+      "DeltaShares_num": -7765844.048105016,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NAN",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 6.89604505,
+      "Delta_pp_num": -0.11375479000000066,
+      "DeltaShares_num": -340346.9944960475,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ELD",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 6.82886471,
+      "Delta_pp_num": -0.48436477,
+      "DeltaShares_num": -1043315.9990757145,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FFM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 6.69058787,
+      "Delta_pp_num": 0.013254110000000097,
+      "DeltaShares_num": 115677.99339725822,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MI6",
+      "Sector": "Materials",
+      "PctShort_pp_num": 6.44108815,
+      "Delta_pp_num": -0.2975632300000006,
+      "DeltaShares_num": -7618206.988359511,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ABB",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 6.41955531,
+      "Delta_pp_num": -0.38629252000000047,
+      "DeltaShares_num": -1331960.0116399974,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SBM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 6.37430262,
+      "Delta_pp_num": 0.003164769999999706,
+      "DeltaShares_num": 38801.89775906503,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NCK",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 6.36653162,
+      "Delta_pp_num": -0.5212187100000003,
+      "DeltaShares_num": -445802.00598178245,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MIN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 6.35467746,
+      "Delta_pp_num": -0.4357732799999994,
+      "DeltaShares_num": -865508.9996447861,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DMP",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 6.34965945,
+      "Delta_pp_num": 0.037295610000000146,
+      "DeltaShares_num": 35393.99896625709,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BRG",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 6.17025181,
+      "Delta_pp_num": -0.18744391999999976,
+      "DeltaShares_num": -273428.99349349923,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WBT",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 5.96629387,
+      "Delta_pp_num": -0.2507881999999997,
+      "DeltaShares_num": -610368.9932723753,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MGH",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 5.94962853,
+      "Delta_pp_num": 0.24695219000000002,
+      "DeltaShares_num": 803896.9988986664,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ILU",
+      "Sector": "Materials",
+      "PctShort_pp_num": 5.73969928,
+      "Delta_pp_num": -0.7544390100000005,
+      "DeltaShares_num": -3253514.005766548,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BJY",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 5.7320154,
+      "Delta_pp_num": -0.2713877499999997,
+      "DeltaShares_num": -794102.0015600026,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SRL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 5.64724464,
+      "Delta_pp_num": -0.26145554000000004,
+      "DeltaShares_num": -450359.01055654325,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GLC",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 5.61636084,
+      "Delta_pp_num": 0.05008407999999953,
+      "DeltaShares_num": 60723.00087533612,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CAR",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 5.61069412,
+      "Delta_pp_num": -0.3807022299999998,
+      "DeltaShares_num": -1444318.0032038912,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CHN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 5.49613401,
+      "Delta_pp_num": -0.72541075,
+      "DeltaShares_num": -2830281.0003789403,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IPH",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 5.47893282,
+      "Delta_pp_num": -1.3328508499999998,
+      "DeltaShares_num": -3422286.9810522106,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PNV",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 5.39683886,
+      "Delta_pp_num": -1.0468938799999998,
+      "DeltaShares_num": -7232392.993187949,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CBO",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 5.15940913,
+      "Delta_pp_num": -0.054171079999999705,
+      "DeltaShares_num": -260246.98747960106,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AUB",
+      "Sector": "Financials",
+      "PctShort_pp_num": 5.14387891,
+      "Delta_pp_num": -0.6886018400000005,
+      "DeltaShares_num": -899593.0038475133,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MP1",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 5.00338741,
+      "Delta_pp_num": -0.32318510999999983,
+      "DeltaShares_num": -770412.9991303254,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NL8",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.98054157,
+      "Delta_pp_num": 0.7929896,
+      "DeltaShares_num": 3164119.999140048,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "OBM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 4.99041514,
+      "Delta_pp_num": -0.23187738000000024,
+      "DeltaShares_num": -4593196.830906674,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PDI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 4.9610206,
+      "Delta_pp_num": -0.24356257999999986,
+      "DeltaShares_num": -2408091.95394817,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PNI",
+      "Sector": "Financials",
+      "PctShort_pp_num": 4.92669264,
+      "Delta_pp_num": -0.26178343000000037,
+      "DeltaShares_num": -637917.0167143326,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BOQ",
+      "Sector": "Financials",
+      "PctShort_pp_num": 4.89689088,
+      "Delta_pp_num": -0.23491251000000002,
+      "DeltaShares_num": -1534352.0320538916,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MTS",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 4.77294494,
+      "Delta_pp_num": -0.43027111999999956,
+      "DeltaShares_num": -4731804.052656859,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SUL",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 4.73932997,
+      "Delta_pp_num": -0.5075369800000002,
+      "DeltaShares_num": -1146152.9981397,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LIC",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 4.73145346,
+      "Delta_pp_num": -0.8612087500000003,
+      "DeltaShares_num": -1048435.9973027259,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ORA",
+      "Sector": "Materials",
+      "PctShort_pp_num": 4.59690498,
+      "Delta_pp_num": -1.0006473200000006,
+      "DeltaShares_num": -12200195.901953407,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NEC",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 4.56825787,
+      "Delta_pp_num": -0.20747922999999968,
+      "DeltaShares_num": -3290127.04243204,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ASX",
+      "Sector": "Financials",
+      "PctShort_pp_num": 4.51363626,
+      "Delta_pp_num": -0.63336478,
+      "DeltaShares_num": -1249942.986543836,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HMC",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 4.43272266,
+      "Delta_pp_num": -0.27599723000000065,
+      "DeltaShares_num": -1138807.988104254,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EVN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 4.32488726,
+      "Delta_pp_num": -0.6337620100000008,
+      "DeltaShares_num": -13076196.016208038,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NXG",
+      "Sector": "Energy",
+      "PctShort_pp_num": 4.26929001,
+      "Delta_pp_num": 0.05625140999999978,
+      "DeltaShares_num": 72445.99855917878,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DXS",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 4.23753783,
+      "Delta_pp_num": 0.14275638999999973,
+      "DeltaShares_num": 1517322.9823623598,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DGT",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 4.2257342,
+      "Delta_pp_num": -0.016246620000000433,
+      "DeltaShares_num": -90829.00119980797,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "A2M",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 4.21249688,
+      "Delta_pp_num": -2.47598478,
+      "DeltaShares_num": -18026552.03589963,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TPW",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 4.08444317,
+      "Delta_pp_num": -0.17406151999999953,
+      "DeltaShares_num": -202863.01148891076,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ARB",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 4.00770163,
+      "Delta_pp_num": -0.022140370000000686,
+      "DeltaShares_num": -18582.003829770256,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MAQ",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 4.0037508,
+      "Delta_pp_num": -0.019151279999999993,
+      "DeltaShares_num": -4935.999581769458,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SXE",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 3.94477075,
+      "Delta_pp_num": -0.19437865,
+      "DeltaShares_num": -600045.9906330649,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "JBH",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 3.91803624,
+      "Delta_pp_num": -0.12813582999999973,
+      "DeltaShares_num": -140096.00402639247,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AGL",
+      "Sector": "Utilities",
+      "PctShort_pp_num": 3.88355741,
+      "Delta_pp_num": -0.035636860000000325,
+      "DeltaShares_num": -239745.98957808688,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LIN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.86488369,
+      "Delta_pp_num": -0.14394393999999977,
+      "DeltaShares_num": -2662094.051575333,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PPT",
+      "Sector": "Financials",
+      "PctShort_pp_num": 3.86099895,
+      "Delta_pp_num": -0.48646703,
+      "DeltaShares_num": -565910.9925999101,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "JHX",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.84207957,
+      "Delta_pp_num": -0.08994882999999998,
+      "DeltaShares_num": -244139.01184433512,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PME",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 3.71362245,
+      "Delta_pp_num": -0.3976721999999997,
+      "DeltaShares_num": -415448.00020128535,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BEN",
+      "Sector": "Financials",
+      "PctShort_pp_num": 3.6960865,
+      "Delta_pp_num": -0.39590716000000015,
+      "DeltaShares_num": -2305372.998725388,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ALD",
+      "Sector": "Energy",
+      "PctShort_pp_num": 3.64401364,
+      "Delta_pp_num": -0.5295140099999998,
+      "DeltaShares_num": -1261843.000329068,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HLI",
+      "Sector": "Financials",
+      "PctShort_pp_num": 3.59642649,
+      "Delta_pp_num": -0.20003261000000006,
+      "DeltaShares_num": -543757.9812852349,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MAF",
+      "Sector": "Financials",
+      "PctShort_pp_num": 3.56348338,
+      "Delta_pp_num": -0.2548563100000001,
+      "DeltaShares_num": -508131.9986168165,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NHC",
+      "Sector": "Energy",
+      "PctShort_pp_num": 3.56130699,
+      "Delta_pp_num": 0.0009019299999999397,
+      "DeltaShares_num": 7613.962974630296,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TYR",
+      "Sector": "Financials",
+      "PctShort_pp_num": 3.49765764,
+      "Delta_pp_num": -1.1918421100000005,
+      "DeltaShares_num": -6354172.962437328,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EQR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.48259631,
+      "Delta_pp_num": -0.02315111000000014,
+      "DeltaShares_num": -1099294.5295091867,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NHF",
+      "Sector": "Financials",
+      "PctShort_pp_num": 3.45140687,
+      "Delta_pp_num": 0.1417860700000002,
+      "DeltaShares_num": 695732.0235307664,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FMG",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.42305303,
+      "Delta_pp_num": -0.3883875999999997,
+      "DeltaShares_num": -11958317.949862167,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EMR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.41523581,
+      "Delta_pp_num": -0.23590540999999998,
+      "DeltaShares_num": -1565368.9845823906,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HUB",
+      "Sector": "Financials",
+      "PctShort_pp_num": 3.39730257,
+      "Delta_pp_num": -0.06448592000000009,
+      "DeltaShares_num": -52740.00119518256,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KCN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.39546557,
+      "Delta_pp_num": 0.05445874999999978,
+      "DeltaShares_num": 145083.01346584782,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AINF",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 3.35507978,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SIG",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 3.33244557,
+      "Delta_pp_num": -0.5581862100000001,
+      "DeltaShares_num": -64435357.35393089,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HVN",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 3.30851034,
+      "Delta_pp_num": -0.29382611999999986,
+      "DeltaShares_num": -3661093.0063900203,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SMI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.28107071,
+      "Delta_pp_num": -0.20498886000000027,
+      "DeltaShares_num": -2030631.0506902859,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MMS",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 3.2704496,
+      "Delta_pp_num": -0.019954620000000034,
+      "DeltaShares_num": -13897.000795709435,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BC8",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.17162015,
+      "Delta_pp_num": -0.07923047000000016,
+      "DeltaShares_num": -577574.0409299843,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NST",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.15426778,
+      "Delta_pp_num": -0.11658800000000014,
+      "DeltaShares_num": -1661897.0995837972,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NEU",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 3.14077709,
+      "Delta_pp_num": -0.2759004800000002,
+      "DeltaShares_num": -349770.0082990844,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ING",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 3.12397892,
+      "Delta_pp_num": -0.017948319999999907,
+      "DeltaShares_num": -66740.00857919082,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EQT",
+      "Sector": "Financials",
+      "PctShort_pp_num": 3.10591714,
+      "Delta_pp_num": 0.02039553999999999,
+      "DeltaShares_num": 5472.9995743985055,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ALK",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.09545746,
+      "Delta_pp_num": -0.2531195799999999,
+      "DeltaShares_num": -3458131.904854946,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PXA",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 3.07128831,
+      "Delta_pp_num": -1.1687799200000004,
+      "DeltaShares_num": -2056307.0009866403,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GYG",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 3.07067252,
+      "Delta_pp_num": -0.055065710000000045,
+      "DeltaShares_num": -54960.004761769436,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EIQ",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 3.05872922,
+      "Delta_pp_num": 0.03194052999999997,
+      "DeltaShares_num": 239513.97874892876,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WDS",
+      "Sector": "Energy",
+      "PctShort_pp_num": 3.04219319,
+      "Delta_pp_num": -0.0980669999999999,
+      "DeltaShares_num": -1864351.877235815,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WA1",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.03585751,
+      "Delta_pp_num": 0.029710420000000237,
+      "DeltaShares_num": 22090.998289291747,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "S32",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.0291469,
+      "Delta_pp_num": -0.16604580999999996,
+      "DeltaShares_num": -7415316.865225852,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NEM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.01102745,
+      "Delta_pp_num": 0.05416535999999983,
+      "DeltaShares_num": 39954.99872257421,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MPL",
+      "Sector": "Financials",
+      "PctShort_pp_num": 2.9737839,
+      "Delta_pp_num": -0.2982922399999999,
+      "DeltaShares_num": -8214977.954268575,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GNC",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 2.91560894,
+      "Delta_pp_num": 7.7389999999955e-05,
+      "DeltaShares_num": 167.9967021215707,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SOL",
+      "Sector": "Financials",
+      "PctShort_pp_num": 2.90953177,
+      "Delta_pp_num": -0.14645372999999973,
+      "DeltaShares_num": -556542.0062061641,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SNL",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 2.84883153,
+      "Delta_pp_num": -0.020133200000000073,
+      "DeltaShares_num": -8832.000969539862,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AAI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 2.80526586,
+      "Delta_pp_num": -0.5698366099999999,
+      "DeltaShares_num": -247891.9974018333,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "JDO",
+      "Sector": "Financials",
+      "PctShort_pp_num": 2.80052762,
+      "Delta_pp_num": -1.16070977,
+      "DeltaShares_num": -13035558.955104806,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CTD",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 2.78105844,
+      "Delta_pp_num": 0.013463659999999766,
+      "DeltaShares_num": 18705.99479254475,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GGP",
+      "Sector": "Materials",
+      "PctShort_pp_num": 2.76414632,
+      "Delta_pp_num": -0.5224046699999998,
+      "DeltaShares_num": -3531805.0004597157,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CBA",
+      "Sector": "Financials",
+      "PctShort_pp_num": 2.64263853,
+      "Delta_pp_num": -0.2184589899999998,
+      "DeltaShares_num": -3655828.9653169885,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WGX",
+      "Sector": "Materials",
+      "PctShort_pp_num": 2.62926583,
+      "Delta_pp_num": -0.013105169999999777,
+      "DeltaShares_num": -123049.01719326153,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RHC",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 2.6219577,
+      "Delta_pp_num": -0.18060969000000027,
+      "DeltaShares_num": -416901.00607468747,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DRR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 2.60790545,
+      "Delta_pp_num": -0.71587632,
+      "DeltaShares_num": -3807462.014768591,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RFF",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 2.58251425,
+      "Delta_pp_num": -0.2203354700000002,
+      "DeltaShares_num": -858698.0015447475,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KAR",
+      "Sector": "Energy",
+      "PctShort_pp_num": 2.49446777,
+      "Delta_pp_num": -0.41076054000000006,
+      "DeltaShares_num": -2862648.0219136104,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "STO",
+      "Sector": "Energy",
+      "PctShort_pp_num": 2.48903098,
+      "Delta_pp_num": -0.4027724800000003,
+      "DeltaShares_num": -13081135.699789152,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ACL",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 2.48084826,
+      "Delta_pp_num": 0.005010210000000015,
+      "DeltaShares_num": 9344.992838368751,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ARF",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 2.47740071,
+      "Delta_pp_num": -0.59917716,
+      "DeltaShares_num": -2448751.993730368,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TEA",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 2.47221568,
+      "Delta_pp_num": 0.07592228000000034,
+      "DeltaShares_num": 216179.99692127295,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WBC",
+      "Sector": "Financials",
+      "PctShort_pp_num": 2.46300993,
+      "Delta_pp_num": -0.350085,
+      "DeltaShares_num": -11973968.825309262,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SX2",
+      "Sector": "Materials",
+      "PctShort_pp_num": 2.44802037,
+      "Delta_pp_num": -0.19761498,
+      "DeltaShares_num": -314098.00157946395,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MQYM",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 2.43450832,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EML",
+      "Sector": "Financials",
+      "PctShort_pp_num": 2.40898094,
+      "Delta_pp_num": -0.029788499999999996,
+      "DeltaShares_num": -116713.03290160559,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CHC",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 2.40742969,
+      "Delta_pp_num": -0.22334339000000014,
+      "DeltaShares_num": -1056407.9788516443,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "XVGHAF",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 2.38888889,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TCL",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 2.37209273,
+      "Delta_pp_num": -0.31881468,
+      "DeltaShares_num": -9950574.02393037,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WHC",
+      "Sector": "Energy",
+      "PctShort_pp_num": 2.3682327,
+      "Delta_pp_num": -0.33589486999999973,
+      "DeltaShares_num": -2748519.049142707,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ASB",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 2.31699541,
+      "Delta_pp_num": -0.04693569999999969,
+      "DeltaShares_num": -197529.9932792727,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "XRO",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 2.31680812,
+      "Delta_pp_num": -0.0757055099999997,
+      "DeltaShares_num": -129333.0062205419,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NAB",
+      "Sector": "Financials",
+      "PctShort_pp_num": 2.30902908,
+      "Delta_pp_num": -0.4540817699999997,
+      "DeltaShares_num": -14160413.013483003,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HDN",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 2.2761016,
+      "Delta_pp_num": -0.03433617999999994,
+      "DeltaShares_num": -718390.041399993,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IEL",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 2.23920415,
+      "Delta_pp_num": -0.0014055000000001705,
+      "DeltaShares_num": -3912.0154456049204,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "REH",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 2.18945474,
+      "Delta_pp_num": -0.20017495000000007,
+      "DeltaShares_num": -1231260.0173787717,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TCG",
+      "Sector": "Materials",
+      "PctShort_pp_num": 2.1883696,
+      "Delta_pp_num": -0.016083730000000074,
+      "DeltaShares_num": -204837.0551318787,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "QRI",
+      "Sector": "Financials",
+      "PctShort_pp_num": 2.17879316,
+      "Delta_pp_num": -0.022540830000000067,
+      "DeltaShares_num": -142260.96526269615,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RIC",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 2.13805129,
+      "Delta_pp_num": -0.22348917000000013,
+      "DeltaShares_num": -837756.0238020867,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CIP",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 2.12125946,
+      "Delta_pp_num": -0.22402204999999986,
+      "DeltaShares_num": -1398766.9566096533,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HLS",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 2.11855841,
+      "Delta_pp_num": -0.23941473000000002,
+      "DeltaShares_num": -1738579.0085489452,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BNZ",
+      "Sector": "Materials",
+      "PctShort_pp_num": 2.11833535,
+      "Delta_pp_num": 0.37359469000000023,
+      "DeltaShares_num": 1285019.9942075713,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SFR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 2.07589657,
+      "Delta_pp_num": -0.5722475,
+      "DeltaShares_num": -2678181.991146749,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DTL",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 2.0538245,
+      "Delta_pp_num": -0.13278170999999972,
+      "DeltaShares_num": -206054.9982121,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HSN",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 2.02775567,
+      "Delta_pp_num": 0.02753716000000006,
+      "DeltaShares_num": 56462.99089089641,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SGM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 2.00282415,
+      "Delta_pp_num": -0.04455088000000007,
+      "DeltaShares_num": -86086.99794082111,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DNL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.9913181,
+      "Delta_pp_num": 0.24922675000000005,
+      "DeltaShares_num": 4364829.996968366,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "REA",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 1.97942666,
+      "Delta_pp_num": -0.27535726000000005,
+      "DeltaShares_num": -360331.9927643514,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ELS",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 1.97764788,
+      "Delta_pp_num": 0.004119009999999923,
+      "DeltaShares_num": 9318.986581546254,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SDR",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 1.9698598,
+      "Delta_pp_num": -1.08007469,
+      "DeltaShares_num": -3057527.999687162,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DPM",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 1.96292802,
+      "Delta_pp_num": -0.009092689999999903,
+      "DeltaShares_num": -839.9998873840959,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TUA",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 1.92516917,
+      "Delta_pp_num": 0.005201170000000088,
+      "DeltaShares_num": 28523.01712720096,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "JIN",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 1.89390228,
+      "Delta_pp_num": -0.3552289999999998,
+      "DeltaShares_num": -223020.99955373583,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CLW",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 1.89068087,
+      "Delta_pp_num": -0.0943674000000001,
+      "DeltaShares_num": -684995.0164135881,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CSC",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.87154271,
+      "Delta_pp_num": 0.27932212,
+      "DeltaShares_num": 569331.009341679,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DOW",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.85326219,
+      "Delta_pp_num": -0.2050604600000001,
+      "DeltaShares_num": -1317430.9617275447,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PMT",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.84128411,
+      "Delta_pp_num": -0.07345751000000011,
+      "DeltaShares_num": -512973.023506118,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SGH",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.78086644,
+      "Delta_pp_num": 0.007074500000000095,
+      "DeltaShares_num": 28629.013944884762,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SIQ",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.77073727,
+      "Delta_pp_num": -0.009770220000000052,
+      "DeltaShares_num": -13452.002641290892,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IAG",
+      "Sector": "Financials",
+      "PctShort_pp_num": 1.76239721,
+      "Delta_pp_num": -0.2013866099999999,
+      "DeltaShares_num": -4710854.032161213,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KLS",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.74799282,
+      "Delta_pp_num": -0.24509770000000008,
+      "DeltaShares_num": -666572.9941283669,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BRE",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.7395301,
+      "Delta_pp_num": 0.06328070000000019,
+      "DeltaShares_num": 174752.0045608133,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ANZ",
+      "Sector": "Financials",
+      "PctShort_pp_num": 1.73619611,
+      "Delta_pp_num": -0.0989290599999999,
+      "DeltaShares_num": -2983621.20445507,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BWP",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 1.71306428,
+      "Delta_pp_num": -0.37042818,
+      "DeltaShares_num": -2909515.952722879,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VNT",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.71263161,
+      "Delta_pp_num": 0.042342300000000055,
+      "DeltaShares_num": 196230.07351519354,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CKF",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 1.71212023,
+      "Delta_pp_num": 0.20664266999999992,
+      "DeltaShares_num": 244749.00211599632,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SS1",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.71050139,
+      "Delta_pp_num": -0.09666926000000009,
+      "DeltaShares_num": -179333.00220917724,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BHP",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.70986536,
+      "Delta_pp_num": -0.04020857000000011,
+      "DeltaShares_num": -2044277.0432525575,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SCG",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 1.69970831,
+      "Delta_pp_num": -0.20693143999999997,
+      "DeltaShares_num": -10821322.093062952,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NWL",
+      "Sector": "Financials",
+      "PctShort_pp_num": 1.67952938,
+      "Delta_pp_num": 0.0049253499999999395,
+      "DeltaShares_num": 12105.990577067714,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DXI",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 1.67153026,
+      "Delta_pp_num": 0.047559999999999825,
+      "DeltaShares_num": 145293.01345959865,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "APE",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 1.66112796,
+      "Delta_pp_num": -0.15944395,
+      "DeltaShares_num": -451723.01568365283,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NWS",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 1.64377769,
+      "Delta_pp_num": -0.0883594299999999,
+      "DeltaShares_num": -32833.99926355423,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BAP",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 1.64055422,
+      "Delta_pp_num": 0.010967619999999956,
+      "DeltaShares_num": 73785.00113334134,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SGQ",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.64026964,
+      "Delta_pp_num": -0.22109208999999996,
+      "DeltaShares_num": -10434132.960856408,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RRL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.63322886,
+      "Delta_pp_num": -0.1685257899999999,
+      "DeltaShares_num": -1278599.0411322732,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "COL",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 1.63250525,
+      "Delta_pp_num": -0.5104796199999999,
+      "DeltaShares_num": -6861112.971545331,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "360",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 1.60943432,
+      "Delta_pp_num": 0.011595699999999987,
+      "DeltaShares_num": 19027.990932981018,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IDX",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 1.60873227,
+      "Delta_pp_num": -0.30813526,
+      "DeltaShares_num": -1151491.988379402,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MYR",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 1.58601729,
+      "Delta_pp_num": -0.008494030000000041,
+      "DeltaShares_num": -147010.10136691853,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PMV",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 1.58030614,
+      "Delta_pp_num": 0.10000724000000005,
+      "DeltaShares_num": 159636.00781025225,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WOW",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 1.57813423,
+      "Delta_pp_num": -0.06687659999999984,
+      "DeltaShares_num": -816964.005237069,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AIS",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.57555499,
+      "Delta_pp_num": -0.014484689999999967,
+      "DeltaShares_num": -217374.94525011256,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WES",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 1.57141326,
+      "Delta_pp_num": -0.29386613000000006,
+      "DeltaShares_num": -3335062.9473547265,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SVL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.56360144,
+      "Delta_pp_num": -0.8571661099999999,
+      "DeltaShares_num": -23634685.895100936,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IMR",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 1.56345916,
+      "Delta_pp_num": 0.032587420000000034,
+      "DeltaShares_num": 116874.9845237527,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MLX",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.56067938,
+      "Delta_pp_num": -0.08732359999999995,
+      "DeltaShares_num": -774029.0010769665,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IMD",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.55360624,
+      "Delta_pp_num": -0.04196833,
+      "DeltaShares_num": -218354.02761823684,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AMP",
+      "Sector": "Financials",
+      "PctShort_pp_num": 1.54389344,
+      "Delta_pp_num": 0.047765559999999985,
+      "DeltaShares_num": 1131745.0141848326,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CNU",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 1.54186861,
+      "Delta_pp_num": -0.1717247799999999,
+      "DeltaShares_num": -745092.0010694535,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SHV",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 1.53485467,
+      "Delta_pp_num": -0.020508369999999942,
+      "DeltaShares_num": -28577.9995310097,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CCP",
+      "Sector": "Financials",
+      "PctShort_pp_num": 1.514176,
+      "Delta_pp_num": -0.24289649000000013,
+      "DeltaShares_num": -165332.00407735456,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AOV",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 1.51382187,
+      "Delta_pp_num": -0.027994030000000114,
+      "DeltaShares_num": -37469.9985172688,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NUF",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.46325298,
+      "Delta_pp_num": -0.32793542,
+      "DeltaShares_num": -1260199.9716579737,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "3DA",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.42409764,
+      "Delta_pp_num": -0.05086576999999992,
+      "DeltaShares_num": -315832.9516398031,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BGA",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 1.4205376,
+      "Delta_pp_num": 0.008296940000000141,
+      "DeltaShares_num": 25373.993379501626,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RSG",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.41512495,
+      "Delta_pp_num": 0.07684950999999995,
+      "DeltaShares_num": 1642594.9622441977,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WOR",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.403227,
+      "Delta_pp_num": -0.04933242000000004,
+      "DeltaShares_num": -238723.99415161833,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PEN",
+      "Sector": "Energy",
+      "PctShort_pp_num": 1.32801489,
+      "Delta_pp_num": -0.49017089000000014,
+      "DeltaShares_num": -2801646.977731742,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DBI",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.30985339,
+      "Delta_pp_num": 0.12184141000000004,
+      "DeltaShares_num": 604043.005312305,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MVF",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 1.30282574,
+      "Delta_pp_num": 0.007200580000000123,
+      "DeltaShares_num": 28055.96836207155,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "QAN",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.29699923,
+      "Delta_pp_num": -0.3434024900000001,
+      "DeltaShares_num": -5196364.002748042,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NIC",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.28734379,
+      "Delta_pp_num": -0.010006579999999987,
+      "DeltaShares_num": -434479.2868805751,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LOV",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 1.28516196,
+      "Delta_pp_num": -0.3036586400000001,
+      "DeltaShares_num": -336267.00483688177,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CCL",
+      "Sector": "Financials",
+      "PctShort_pp_num": 1.27205529,
+      "Delta_pp_num": -0.019467740000000067,
+      "DeltaShares_num": -38899.00115411077,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "COF",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 1.26332018,
+      "Delta_pp_num": -0.23612235000000004,
+      "DeltaShares_num": -1410445.9988950798,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BGL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.25930741,
+      "Delta_pp_num": 0.042684949999999944,
+      "DeltaShares_num": 636647.0468592085,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GMG",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 1.24715722,
+      "Delta_pp_num": -0.38009987999999995,
+      "DeltaShares_num": -7826290.94724413,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FBU",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.23273608,
+      "Delta_pp_num": -0.70909289,
+      "DeltaShares_num": -7626732.017355369,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PWH",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 1.22688319,
+      "Delta_pp_num": -0.05415111000000006,
+      "DeltaShares_num": -54462.00343575422,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HJPN",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 1.2250843,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MGR",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 1.21707881,
+      "Delta_pp_num": -0.18021398999999994,
+      "DeltaShares_num": -6944142.030643761,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AMC",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.21355389,
+      "Delta_pp_num": -0.06781034000000008,
+      "DeltaShares_num": -87374.0035060076,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "APA",
+      "Sector": "Utilities",
+      "PctShort_pp_num": 1.18006072,
+      "Delta_pp_num": -0.20375460000000012,
+      "DeltaShares_num": -2715670.9632444847,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SUN",
+      "Sector": "Financials",
+      "PctShort_pp_num": 1.17104132,
+      "Delta_pp_num": -0.35939304000000005,
+      "DeltaShares_num": -3809750.973586142,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ONE",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 1.16932194,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "OBL",
+      "Sector": "Financials",
+      "PctShort_pp_num": 1.1387853,
+      "Delta_pp_num": 0.0008889799999998171,
+      "DeltaShares_num": 2584.0143898841925,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MYX",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 1.12966782,
+      "Delta_pp_num": -0.05193495999999986,
+      "DeltaShares_num": -42529.999407095136,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SRG",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.12333063,
+      "Delta_pp_num": -0.026317429999999975,
+      "DeltaShares_num": -166685.9752927944,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "REG",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 1.12116431,
+      "Delta_pp_num": 0.006273799999999996,
+      "DeltaShares_num": 18976.012091842014,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TNE",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 1.11363694,
+      "Delta_pp_num": 0.0542642299999998,
+      "DeltaShares_num": 177644.01803588402,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AZJ",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.09669644,
+      "Delta_pp_num": -0.050920939999999915,
+      "DeltaShares_num": -857155.8915920593,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TLS",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 1.08869958,
+      "Delta_pp_num": -0.15107026,
+      "DeltaShares_num": -16655687.711514756,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BTR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.0668869,
+      "Delta_pp_num": 0.0019417999999999935,
+      "DeltaShares_num": 24704.902412412688,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WEB",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 1.06600961,
+      "Delta_pp_num": -0.29298482000000003,
+      "DeltaShares_num": -1052756.981220588,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VMM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.06561863,
+      "Delta_pp_num": -0.0034397800000001144,
+      "DeltaShares_num": -5620.998089772882,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SHL",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 1.03738735,
+      "Delta_pp_num": -0.032595840000000154,
+      "DeltaShares_num": -161101.01237915736,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "L1G",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 1.03099987,
+      "Delta_pp_num": 0.010797399999999957,
+      "DeltaShares_num": 277135.05788334087,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AIA",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.0309056,
+      "Delta_pp_num": -0.14451775999999983,
+      "DeltaShares_num": -2463455.0754460506,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ANN",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.99627456,
+      "Delta_pp_num": -0.05871124999999999,
+      "DeltaShares_num": -82380.0041029877,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "APX",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.99327243,
+      "Delta_pp_num": 0.03718126999999993,
+      "DeltaShares_num": 100024.99641028186,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SGP",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.98092508,
+      "Delta_pp_num": -0.043814180000000036,
+      "DeltaShares_num": -1065404.932572499,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SKS",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.97861956,
+      "Delta_pp_num": 0.00803151000000002,
+      "DeltaShares_num": 9271.998484892072,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "INR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.97512248,
+      "Delta_pp_num": -0.30670621,
+      "DeltaShares_num": -9473802.10249025,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IRE",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.94865249,
+      "Delta_pp_num": -0.056785859999999966,
+      "DeltaShares_num": -106070.00920037646,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BML",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.94232807,
+      "Delta_pp_num": -0.047179730000000086,
+      "DeltaShares_num": -275109.01260446943,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CMM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.93495428,
+      "Delta_pp_num": -0.15891508999999993,
+      "DeltaShares_num": -727009.0285479203,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "29M",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.93034342,
+      "Delta_pp_num": -0.006158649999999932,
+      "DeltaShares_num": -107781.08913864009,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "UNI",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.92517011,
+      "Delta_pp_num": -3.909999999995861e-06,
+      "DeltaShares_num": -2.9997836709953845,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RGS",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.91266313,
+      "Delta_pp_num": -0.4870481400000001,
+      "DeltaShares_num": -283834.0053674064,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IFT",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.90112951,
+      "Delta_pp_num": -0.026017960000000007,
+      "DeltaShares_num": -260726.93592182547,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SLC",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.89194219,
+      "Delta_pp_num": -0.017472420000000044,
+      "DeltaShares_num": -90364.98593150266,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "XYZ",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.88804649,
+      "Delta_pp_num": -0.3415548099999999,
+      "DeltaShares_num": -119781.0005275135,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CGF",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.88475166,
+      "Delta_pp_num": -0.006879449999999898,
+      "DeltaShares_num": -46242.997106827796,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ALL",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.87670168,
+      "Delta_pp_num": -0.16984019999999989,
+      "DeltaShares_num": -1006046.023159571,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WPR",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.86707585,
+      "Delta_pp_num": -0.09205715999999997,
+      "DeltaShares_num": -601200.9600794651,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ORG",
+      "Sector": "Utilities",
+      "PctShort_pp_num": 0.85943788,
+      "Delta_pp_num": -0.09246003000000003,
+      "DeltaShares_num": -1592853.0134309009,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ABG",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.85174744,
+      "Delta_pp_num": -0.08800149000000002,
+      "DeltaShares_num": -786432.0325387316,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TAH",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.84984884,
+      "Delta_pp_num": 0.013025010000000004,
+      "DeltaShares_num": 298847.0748914555,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BVS",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.84583186,
+      "Delta_pp_num": 0.005104620000000004,
+      "DeltaShares_num": 22884.01018384518,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KGN",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.83613361,
+      "Delta_pp_num": 0.003685069999999957,
+      "DeltaShares_num": 3509.997151741758,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IMM",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.83413588,
+      "Delta_pp_num": -0.65249552,
+      "DeltaShares_num": -9618502.982238263,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GEM",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.83293781,
+      "Delta_pp_num": -0.005384220000000051,
+      "DeltaShares_num": -40737.98807114549,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AD8",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.82928081,
+      "Delta_pp_num": -0.06866152999999997,
+      "DeltaShares_num": -58065.9978468226,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BBN",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.82921782,
+      "Delta_pp_num": 0.07470409,
+      "DeltaShares_num": 102227.98946846917,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MQG",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.81692819,
+      "Delta_pp_num": 0.04063253,
+      "DeltaShares_num": 155878.99132243218,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RMS",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.8098242,
+      "Delta_pp_num": -0.14916414,
+      "DeltaShares_num": -2802202.9844976775,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RGN",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.80672985,
+      "Delta_pp_num": -0.40798921999999993,
+      "DeltaShares_num": -4669132.083426623,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VCX",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.80551406,
+      "Delta_pp_num": -0.06266050999999995,
+      "DeltaShares_num": -2932804.261991024,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GNP",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.79629939,
+      "Delta_pp_num": -0.0001767799999999875,
+      "DeltaShares_num": -361.001775074983,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "STX",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.78806327,
+      "Delta_pp_num": 0.09123239999999999,
+      "DeltaShares_num": 3290064.0677405745,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SDF",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.78362874,
+      "Delta_pp_num": -0.012742089999999928,
+      "DeltaShares_num": -141690.97403222322,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CPU",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.78327218,
+      "Delta_pp_num": -0.05448808000000005,
+      "DeltaShares_num": -315152.00941125676,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SEK",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.77578387,
+      "Delta_pp_num": -0.052759699999999965,
+      "DeltaShares_num": -188863.99833342945,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BXB",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.77513727,
+      "Delta_pp_num": -0.13586946,
+      "DeltaShares_num": -1805426.0652205665,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CEN",
+      "Sector": "Utilities",
+      "PctShort_pp_num": 0.76603386,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FRS",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.76011377,
+      "Delta_pp_num": 0.059587600000000074,
+      "DeltaShares_num": 1560794.0757880919,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DDR",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.74520215,
+      "Delta_pp_num": -0.039430949999999965,
+      "DeltaShares_num": -71658.98409105139,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GPT",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.73832688,
+      "Delta_pp_num": -0.16985801999999994,
+      "DeltaShares_num": -3253761.8941648845,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GTK",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.73757914,
+      "Delta_pp_num": -3.014999999995105e-05,
+      "DeltaShares_num": -33.99999158701394,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CTT",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.73334909,
+      "Delta_pp_num": -0.003934539999999931,
+      "DeltaShares_num": -14999.970261187758,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GWA",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.71446921,
+      "Delta_pp_num": -0.025151400000000046,
+      "DeltaShares_num": -63981.01891290606,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "COH",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.70027918,
+      "Delta_pp_num": -0.009425229999999951,
+      "DeltaShares_num": -6163.998344759108,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CSL",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.69986681,
+      "Delta_pp_num": -0.02600383000000006,
+      "DeltaShares_num": -124791.9789309036,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WJL",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.69605241,
+      "Delta_pp_num": 0.00744146999999995,
+      "DeltaShares_num": 29210.02875704784,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LNW",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.69378544,
+      "Delta_pp_num": 0.0025139800000000267,
+      "DeltaShares_num": 1937.0010005037766,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "INA",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.69298748,
+      "Delta_pp_num": -0.17482759000000003,
+      "DeltaShares_num": -712567.9976945375,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AXQ",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.69097735,
+      "Delta_pp_num": -0.012395479999999903,
+      "DeltaShares_num": -29887.00213307957,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "YAL",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.68625753,
+      "Delta_pp_num": -0.10893646000000001,
+      "DeltaShares_num": -1438439.979111731,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MEL",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.68512087,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GLF",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.66395861,
+      "Delta_pp_num": -0.11202391,
+      "DeltaShares_num": -426014.0044112643,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PFP",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.6554573,
+      "Delta_pp_num": 0.003968870000000013,
+      "DeltaShares_num": 5475.992580187856,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NXL",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.64383328,
+      "Delta_pp_num": 0.0036519599999998986,
+      "DeltaShares_num": 12545.989617812913,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TPG",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.63977931,
+      "Delta_pp_num": -0.013301129999999994,
+      "DeltaShares_num": -261105.09243221954,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EVT",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.63917322,
+      "Delta_pp_num": -0.012820480000000023,
+      "DeltaShares_num": -20887.005503488006,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "USL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.63034058,
+      "Delta_pp_num": -0.62910188,
+      "DeltaShares_num": -4543930.016660258,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WWI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.62450621,
+      "Delta_pp_num": -0.13297891000000006,
+      "DeltaShares_num": -578815.9877253692,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ALQ",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.62183791,
+      "Delta_pp_num": 0.05787377000000005,
+      "DeltaShares_num": 293734.0097753485,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CRN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.61735489,
+      "Delta_pp_num": 0.004798769999999952,
+      "DeltaShares_num": 80449.15865911916,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IQLT",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.60084871,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SGLLV",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.59570881,
+      "Delta_pp_num": -0.11645307999999999,
+      "DeltaShares_num": -80664.99777726119,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AEU",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.59543448,
+      "Delta_pp_num": -0.03469964000000003,
+      "DeltaShares_num": -145766.00516151683,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CDA",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.5895712,
+      "Delta_pp_num": 0.014810059999999958,
+      "DeltaShares_num": 27001.99729699886,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SKG",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.58810864,
+      "Delta_pp_num": -0.002548810000000068,
+      "DeltaShares_num": -33493.98770575225,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EL8",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.58620523,
+      "Delta_pp_num": -0.36147728999999995,
+      "DeltaShares_num": -1725200.0262751007,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HCW",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.5679169,
+      "Delta_pp_num": -0.001649650000000058,
+      "DeltaShares_num": -9075.977047783323,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BHM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.56066384,
+      "Delta_pp_num": -0.005898779999999992,
+      "DeltaShares_num": -16391.007232092088,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CQE",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.56021798,
+      "Delta_pp_num": 0.001569350000000025,
+      "DeltaShares_num": 5823.995277979644,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AVH",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.55700904,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AUE",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.55674746,
+      "Delta_pp_num": -0.005606790000000084,
+      "DeltaShares_num": -29154.00088904798,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ALX",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.55057633,
+      "Delta_pp_num": -0.14071085000000005,
+      "DeltaShares_num": -2045223.0149243874,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ASL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.54863566,
+      "Delta_pp_num": -0.0034275700000000464,
+      "DeltaShares_num": -7889.989466549596,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CQR",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.54080865,
+      "Delta_pp_num": 0.019170739999999964,
+      "DeltaShares_num": 111426.01714440621,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SSM",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.53832784,
+      "Delta_pp_num": -0.02585362000000002,
+      "DeltaShares_num": -220379.93197208364,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ADH",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.5293775,
+      "Delta_pp_num": -0.13726436000000009,
+      "DeltaShares_num": -247466.99514761253,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PPM",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.52087573,
+      "Delta_pp_num": -0.0006012600000000479,
+      "DeltaShares_num": -2701.9602678879164,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PNR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.51957336,
+      "Delta_pp_num": 0.008155479999999993,
+      "DeltaShares_num": 31511.998399858596,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BRN",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.51874512,
+      "Delta_pp_num": -0.50519147,
+      "DeltaShares_num": -11497863.886283604,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DTR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.51568624,
+      "Delta_pp_num": -0.025580099999999995,
+      "DeltaShares_num": -1026871.0047951825,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CNI",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.51178531,
+      "Delta_pp_num": -0.025480529999999946,
+      "DeltaShares_num": -255684.9928753823,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AEF",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.50215603,
+      "Delta_pp_num": -0.0011927400000000254,
+      "DeltaShares_num": -1367.0016279156553,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SYR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.49689825,
+      "Delta_pp_num": -0.039037690000000014,
+      "DeltaShares_num": -906426.8583036195,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "C79",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.49661625,
+      "Delta_pp_num": 0.005584509999999987,
+      "DeltaShares_num": 6519.010566844605,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VEA",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.49402895,
+      "Delta_pp_num": -0.04944135999999999,
+      "DeltaShares_num": -817800.9477957673,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AFG",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.49003423,
+      "Delta_pp_num": -0.004159880000000005,
+      "DeltaShares_num": -10971.001903662225,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FCL",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.48795397,
+      "Delta_pp_num": 4.638000000001252e-05,
+      "DeltaShares_num": 160.03027784707956,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GNG",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.46976402,
+      "Delta_pp_num": 0.05190675,
+      "DeltaShares_num": 98897.00423951261,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TTM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.46560415,
+      "Delta_pp_num": -0.02679811999999998,
+      "DeltaShares_num": -77183.01934895385,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RMD",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.46231306,
+      "Delta_pp_num": -0.017607329999999977,
+      "DeltaShares_num": -98648.00146691129,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RWC",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.45691637,
+      "Delta_pp_num": -0.005308050000000009,
+      "DeltaShares_num": -14526.98306872975,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MEK",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.45575341,
+      "Delta_pp_num": -0.10154807999999993,
+      "DeltaShares_num": -3596274.9117548186,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WTM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.44394729,
+      "Delta_pp_num": 0.004904230000000009,
+      "DeltaShares_num": 21884.024198349565,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AUC",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.44024754,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ASN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.43672852,
+      "Delta_pp_num": -0.10909600000000003,
+      "DeltaShares_num": -1771340.035041201,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CXU",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.42792141,
+      "Delta_pp_num": -0.04053917000000001,
+      "DeltaShares_num": -828751.9687382653,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AGE",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.42578025,
+      "Delta_pp_num": -0.23642985,
+      "DeltaShares_num": -11428305.205111623,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WIA",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.41962115,
+      "Delta_pp_num": -0.005640829999999986,
+      "DeltaShares_num": -112991.01954034716,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "QBE",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.40385702,
+      "Delta_pp_num": 0.017819850000000026,
+      "DeltaShares_num": 266256.0997563731,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KOA",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.40046457,
+      "Delta_pp_num": 0.003424010000000033,
+      "DeltaShares_num": 3117.997221153695,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AEE",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.35909209,
+      "Delta_pp_num": -0.09745442000000004,
+      "DeltaShares_num": -972050.9592532231,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SGR",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.35426679,
+      "Delta_pp_num": -0.09204680999999998,
+      "DeltaShares_num": -6205906.350473739,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PYC",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.35030855,
+      "Delta_pp_num": -0.006227870000000024,
+      "DeltaShares_num": -61328.97766357893,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AX1",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.34426319,
+      "Delta_pp_num": -0.015117800000000015,
+      "DeltaShares_num": -90886.04782397207,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "OCL",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.33688543,
+      "Delta_pp_num": 0.0003465999999999747,
+      "DeltaShares_num": 328.0012810979388,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SLVM",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.33582299,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GDI",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.33049528,
+      "Delta_pp_num": -0.0006648799999999788,
+      "DeltaShares_num": -3584.9695038525388,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EBO",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.32336008,
+      "Delta_pp_num": -0.004017290000000007,
+      "DeltaShares_num": -8399.011234280071,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MRT",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.31587903,
+      "Delta_pp_num": -0.018746150000000017,
+      "DeltaShares_num": -70014.0112746635,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "POL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.31065395,
+      "Delta_pp_num": -0.08351691,
+      "DeltaShares_num": -257587.98927679588,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SPL",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.30892024,
+      "Delta_pp_num": -0.03100073999999997,
+      "DeltaShares_num": -149705.99997179187,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IBTC",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.30573358,
+      "Delta_pp_num": -0.99377742,
+      "DeltaShares_num": -147359.999036634,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CXL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.30531015,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SMR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.30516846,
+      "Delta_pp_num": -0.0032170300000000096,
+      "DeltaShares_num": -28998.039283270482,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MND",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.3020899,
+      "Delta_pp_num": -0.021722499999999978,
+      "DeltaShares_num": -21849.998910400027,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DEV",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.30119138,
+      "Delta_pp_num": -0.24237692,
+      "DeltaShares_num": -1721677.0010903715,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GLN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.30044753,
+      "Delta_pp_num": -0.0073239299999999785,
+      "DeltaShares_num": -93169.90814562421,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ARR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.29412589,
+      "Delta_pp_num": -0.025012299999999987,
+      "DeltaShares_num": -144252.9810592772,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AAR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.28702402,
+      "Delta_pp_num": -0.009533059999999982,
+      "DeltaShares_num": -174387.02280166093,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BTL",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.28274413,
+      "Delta_pp_num": 0.0002320899999999626,
+      "DeltaShares_num": 3499.9881870467216,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MMI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.282372,
+      "Delta_pp_num": -0.26893408,
+      "DeltaShares_num": -830382.0090053697,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NWH",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.28067072,
+      "Delta_pp_num": 0.006237889999999968,
+      "DeltaShares_num": 28782.031607080484,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PRU",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.27957054,
+      "Delta_pp_num": -0.025974739999999996,
+      "DeltaShares_num": -346239.09345729323,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IGO",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.27901516,
+      "Delta_pp_num": -0.077382,
+      "DeltaShares_num": -585988.9790556598,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NTU",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.27610923,
+      "Delta_pp_num": -0.2377072,
+      "DeltaShares_num": -22687141.50569714,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LRV",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.27367439,
+      "Delta_pp_num": -0.2699615,
+      "DeltaShares_num": -1410778.9931768253,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EBR",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.26774427,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SMG",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.26696882,
+      "Delta_pp_num": -0.14762651999999998,
+      "DeltaShares_num": -706804.9813916627,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NGI",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.26611058,
+      "Delta_pp_num": 0.0020003299999999946,
+      "DeltaShares_num": 12205.977774079656,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "OML",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.26015248,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BVR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.25914296,
+      "Delta_pp_num": 0.02297356999999997,
+      "DeltaShares_num": 49616.989073125296,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PRN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.25737811,
+      "Delta_pp_num": -0.013424199999999997,
+      "DeltaShares_num": -125227.9804722881,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VDAL",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.2563356,
+      "Delta_pp_num": 0.08890059,
+      "DeltaShares_num": 9272.000307107699,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GDX",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.2513228,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VSL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.2373501,
+      "Delta_pp_num": -0.20706208999999998,
+      "DeltaShares_num": -303407.9976521639,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VGN",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.23497171,
+      "Delta_pp_num": -0.004307019999999995,
+      "DeltaShares_num": -33777.02241051919,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "XCLWAU",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.23238804,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AAC",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 0.23127503,
+      "Delta_pp_num": -0.0006510000000000127,
+      "DeltaShares_num": -3924.0115229701623,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TRE",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.22970047,
+      "Delta_pp_num": 0.00028700999999997645,
+      "DeltaShares_num": 3081.9438030598685,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AQZ",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.22653665,
+      "Delta_pp_num": 0.009898770000000001,
+      "DeltaShares_num": 21617.99368831626,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HCH",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.22478575,
+      "Delta_pp_num": -0.012195070000000002,
+      "DeltaShares_num": -24743.998980359233,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FPR",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.22162229,
+      "Delta_pp_num": -0.009819560000000005,
+      "DeltaShares_num": -20963.006335605984,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IVR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.22137659,
+      "Delta_pp_num": -0.0003812599999999944,
+      "DeltaShares_num": -9999.907465274446,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CWY",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.21909325,
+      "Delta_pp_num": -0.006160610000000011,
+      "DeltaShares_num": -138150.04385446943,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WAF",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.21444008,
+      "Delta_pp_num": 0.004122700000000007,
+      "DeltaShares_num": 47203.01377566764,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HUM",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.21283569,
+      "Delta_pp_num": -0.7355006199999999,
+      "DeltaShares_num": -3763669.976410511,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BOT",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.21268945,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MPW",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.21145251,
+      "Delta_pp_num": -0.08351531999999998,
+      "DeltaShares_num": -107175.99687031441,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DRGN",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.20955934,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GG8",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.20259056,
+      "Delta_pp_num": -0.0008054399999999906,
+      "DeltaShares_num": -7376.058955535991,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ARD",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.20235165,
+      "Delta_pp_num": 0.015591219999999989,
+      "DeltaShares_num": 280956.8811281165,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CEL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.19995646,
+      "Delta_pp_num": -0.012846830000000004,
+      "DeltaShares_num": -22018.993471251102,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "JMS",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.19961872,
+      "Delta_pp_num": -0.046689110000000006,
+      "DeltaShares_num": -919458.8462012084,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MEI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.19756669,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AEL",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.19683586,
+      "Delta_pp_num": -0.011471549999999997,
+      "DeltaShares_num": -34400.97946858045,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IHVV",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.19142204,
+      "Delta_pp_num": 0.09449200999999999,
+      "DeltaShares_num": 64903.003931404084,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CYM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.19110853,
+      "Delta_pp_num": 0.009207999999999994,
+      "DeltaShares_num": 59032.01682663988,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SKC",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.18813494,
+      "Delta_pp_num": 0.018131459999999988,
+      "DeltaShares_num": 199999.98462478607,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FXG",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.18547206,
+      "Delta_pp_num": -0.02423918,
+      "DeltaShares_num": -135156.98971013539,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RPL",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.18411977,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AMA",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.18374533,
+      "Delta_pp_num": -0.015457129999999986,
+      "DeltaShares_num": -74191.98889900197,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ACF",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.18296292,
+      "Delta_pp_num": 0.0009500600000000026,
+      "DeltaShares_num": 4011.981781820534,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RXL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.18002725,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MYS",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.17593409,
+      "Delta_pp_num": 0.007438919999999988,
+      "DeltaShares_num": 12725.995141925989,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MTM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.17484384,
+      "Delta_pp_num": -0.14106778,
+      "DeltaShares_num": -1072561.96019315,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FEX",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.17431821,
+      "Delta_pp_num": -0.29737915000000004,
+      "DeltaShares_num": -2291855.999606737,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BSL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.17325773,
+      "Delta_pp_num": -0.02771061999999999,
+      "DeltaShares_num": -121393.9722101721,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GOZ",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.17246673,
+      "Delta_pp_num": -0.19188923999999996,
+      "DeltaShares_num": -1448012.9876729301,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ORI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.171173,
+      "Delta_pp_num": -0.01312343000000002,
+      "DeltaShares_num": -61016.018092611106,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PGL",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.1708977,
+      "Delta_pp_num": 0.007720840000000007,
+      "DeltaShares_num": 18068.003096235218,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MM8",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.16995934,
+      "Delta_pp_num": -0.000368970000000024,
+      "DeltaShares_num": -3426.024275054224,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ETM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.16957024,
+      "Delta_pp_num": -0.0017034699999999847,
+      "DeltaShares_num": -37484.86682129279,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SVM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.1634275,
+      "Delta_pp_num": -4.2079999999999895e-05,
+      "DeltaShares_num": -276.028474222403,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FAL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.16021679,
+      "Delta_pp_num": -0.011544229999999989,
+      "DeltaShares_num": -30471.9886968761,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "APZ",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.1570023,
+      "Delta_pp_num": -0.003573639999999989,
+      "DeltaShares_num": -8192.005779607978,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GXLD",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.15488317,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WCN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.1512218,
+      "Delta_pp_num": 0.00010732999999998882,
+      "DeltaShares_num": 215.00735529884696,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RDX",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.15070177,
+      "Delta_pp_num": 0.00016531000000000184,
+      "DeltaShares_num": 868.0121086267754,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HAS",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.14526822,
+      "Delta_pp_num": -0.04334146,
+      "DeltaShares_num": -111524.99490429356,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CTM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.1451502,
+      "Delta_pp_num": -0.06817107,
+      "DeltaShares_num": -448697.0035250472,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "XCLWBR",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.14045802,
+      "Delta_pp_num": 0.01450382,
+      "DeltaShares_num": 38000.00840000005,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBI34",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.13912791,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SPZ",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.13731719,
+      "Delta_pp_num": -0.0030221500000000012,
+      "DeltaShares_num": -13260.014499373501,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "COI",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.13696692,
+      "Delta_pp_num": -0.0018811100000000192,
+      "DeltaShares_num": -31584.006764233578,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GL1",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.1355582,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CYV",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.13502957,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NVX",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.12970413,
+      "Delta_pp_num": -0.18396268000000002,
+      "DeltaShares_num": -1835813.9637395449,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FHE",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.12950096,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CEH",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.12781877,
+      "Delta_pp_num": -0.08343536000000001,
+      "DeltaShares_num": -324197.99839464645,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DUG",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.12650589,
+      "Delta_pp_num": -0.0029659599999999897,
+      "DeltaShares_num": -4025.007091831154,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BLX",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.1261905,
+      "Delta_pp_num": -0.0003505699999999945,
+      "DeltaShares_num": -804.0047612321796,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TVN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.12526633,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WC8",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.12412092,
+      "Delta_pp_num": -0.05363024999999999,
+      "DeltaShares_num": -866765.9517918373,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LAU",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.12257713,
+      "Delta_pp_num": -0.0002955399999999969,
+      "DeltaShares_num": -1084.9981572948163,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DHHF",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.1207188,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AS1",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.11950619,
+      "Delta_pp_num": -0.0020465000000000066,
+      "DeltaShares_num": -42887.10820465535,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EMKT",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.11544342,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ALU",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.11487229,
+      "Delta_pp_num": -0.00713772,
+      "DeltaShares_num": -14611.001062219177,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GQG",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.11389591,
+      "Delta_pp_num": 0.022760130000000003,
+      "DeltaShares_num": 673247.8186173248,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KAN",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.10748347,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PWNDA",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.10690206,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RQAV",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.10610738,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SPD",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.10596702,
+      "Delta_pp_num": -0.00111464,
+      "DeltaShares_num": -1474.990973570384,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CWP",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.10566259,
+      "Delta_pp_num": 0.0002035499999999968,
+      "DeltaShares_num": 173.9957266964775,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PGBF",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.104768,
+      "Delta_pp_num": -0.11384907999999999,
+      "DeltaShares_num": -5089.999961854798,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AR1",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.10416351,
+      "Delta_pp_num": -0.007854039999999993,
+      "DeltaShares_num": -299695.66116622556,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AUZ",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.10083777,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MAD",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.0982624,
+      "Delta_pp_num": 0.05679506,
+      "DeltaShares_num": 119668.99750290802,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IPG",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.09722694,
+      "Delta_pp_num": -0.003406010000000001,
+      "DeltaShares_num": -3545.998271223696,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NMG",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.09665871,
+      "Delta_pp_num": -0.02946752000000001,
+      "DeltaShares_num": -3231910.6184466705,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NVA",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.09550349,
+      "Delta_pp_num": -0.0007701999999999987,
+      "DeltaShares_num": -1722.991406423971,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VBND",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.09538673,
+      "Delta_pp_num": 0.08608502,
+      "DeltaShares_num": 106248.9990534654,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MGX",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.09526767,
+      "Delta_pp_num": -0.001879149999999996,
+      "DeltaShares_num": -22182.02657375252,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PAR",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.09474144,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SVR",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.09441263,
+      "Delta_pp_num": -0.006069480000000002,
+      "DeltaShares_num": -11354.002041923988,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CVN",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.09394118,
+      "Delta_pp_num": -7.920999999999623e-05,
+      "DeltaShares_num": -1412.8967913296074,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BUB",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 0.09307821,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GBR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.09165793,
+      "Delta_pp_num": 0.0010319000000000023,
+      "DeltaShares_num": 20358.97015367588,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AGY",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.09154789,
+      "Delta_pp_num": -0.005227249999999989,
+      "DeltaShares_num": -85759.99371974985,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BM1",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.09115691,
+      "Delta_pp_num": -0.026131150000000006,
+      "DeltaShares_num": -95965.00341910758,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ERD",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.09033984,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FWD",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.09019586,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBW35",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.08980392,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PEB",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.08567165,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CNQ",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.08495682,
+      "Delta_pp_num": -0.20131691000000002,
+      "DeltaShares_num": -179256.0050909773,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TM1",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.08271292,
+      "Delta_pp_num": -0.08079184,
+      "DeltaShares_num": -833582.9572640416,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IXR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.08240707,
+      "Delta_pp_num": -0.19940665999999999,
+      "DeltaShares_num": -517849.01003113715,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AXE",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.08115861,
+      "Delta_pp_num": 0.003517360000000011,
+      "DeltaShares_num": 9999.987084472028,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AL3",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.08018841,
+      "Delta_pp_num": -0.11383923,
+      "DeltaShares_num": -651634.9811043394,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "88E",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.07654455,
+      "Delta_pp_num": -0.003665569999999993,
+      "DeltaShares_num": -48787.013148986036,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IAA",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.07471241,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBK39",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.0746,
+      "Delta_pp_num": -8.330000000000837e-06,
+      "DeltaShares_num": -9.995999999999185,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PSC",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.07018728,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TSO",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.06913333,
+      "Delta_pp_num": -0.0007860399999999879,
+      "DeltaShares_num": -1765.9977108236053,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBI38",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.06666667,
+      "Delta_pp_num": 0.060626669999999994,
+      "DeltaShares_num": 90940.005,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CVL",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.06613944,
+      "Delta_pp_num": 8.874999999999855e-05,
+      "DeltaShares_num": 453.01798499998404,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PPK",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.0660702,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TLG",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.06551232,
+      "Delta_pp_num": -0.07012707,
+      "DeltaShares_num": -358297.99187967717,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ACE",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.06547035,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TER",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.06508082,
+      "Delta_pp_num": -0.18747213000000001,
+      "DeltaShares_num": -3416722.969048096,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MAH",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.06505774,
+      "Delta_pp_num": -0.000823299999999999,
+      "DeltaShares_num": -17741.998239594046,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "A1N",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.06297964,
+      "Delta_pp_num": -0.63121088,
+      "DeltaShares_num": -1976008.0142565824,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBI41",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.06289308,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RAS",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.062847,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TTX",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.06179023,
+      "Delta_pp_num": -0.010932419999999998,
+      "DeltaShares_num": -3275.9983727526014,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LKY",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.06164948,
+      "Delta_pp_num": -0.29063349,
+      "DeltaShares_num": -1091985.002464085,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BGD",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.06037852,
+      "Delta_pp_num": -0.0050415299999999955,
+      "DeltaShares_num": -13710.993638764485,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SPK",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.06020248,
+      "Delta_pp_num": -0.0010018099999999988,
+      "DeltaShares_num": -18990.874068469042,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SLD",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.05980101,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TOR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.0589402,
+      "Delta_pp_num": -0.00010138999999999981,
+      "DeltaShares_num": -767.0229005133151,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MKR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.05562383,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EGH",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.05520158,
+      "Delta_pp_num": 0.0011315000000000006,
+      "DeltaShares_num": 6361.9837920650025,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PPS",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.0549826,
+      "Delta_pp_num": 0.02057676,
+      "DeltaShares_num": 100306.03383917641,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CRD",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.05105739,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BKB",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.04990735,
+      "Delta_pp_num": -0.07933269,
+      "DeltaShares_num": -141921.00436532372,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BCI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.04981584,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RML",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.04977007,
+      "Delta_pp_num": -0.005174640000000001,
+      "DeltaShares_num": -134205.03044337593,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EVO",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.04952699,
+      "Delta_pp_num": -0.000398759999999998,
+      "DeltaShares_num": -851.9957360784028,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MTH",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.04852103,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ION",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.04834608,
+      "Delta_pp_num": 0.001502820000000002,
+      "DeltaShares_num": 19999.943849278847,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "XCLWBS",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.04829469,
+      "Delta_pp_num": 0.009449280000000004,
+      "DeltaShares_num": 19560.009600000005,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LTP",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.04804274,
+      "Delta_pp_num": -0.0029279799999999967,
+      "DeltaShares_num": -5348.988022146979,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ODY",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.04718992,
+      "Delta_pp_num": -0.009041689999999998,
+      "DeltaShares_num": -127742.88720862975,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AVM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.04545014,
+      "Delta_pp_num": -0.018565189999999995,
+      "DeltaShares_num": -92824.02646066411,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "QAL",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.04538815,
+      "Delta_pp_num": 0.0015088400000000043,
+      "DeltaShares_num": 4548.013682302815,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "OMA",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.04454017,
+      "Delta_pp_num": -0.04906367,
+      "DeltaShares_num": -266403.0281836109,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IAF",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.04412019,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "QUS",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.0438934,
+      "Delta_pp_num": -0.06964054,
+      "DeltaShares_num": -19039.000767194804,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "STN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.04377966,
+      "Delta_pp_num": -0.020624100000000006,
+      "DeltaShares_num": -155650.9979975581,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "STK",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.04340593,
+      "Delta_pp_num": -0.021208490000000003,
+      "DeltaShares_num": -561541.1699273183,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AZY",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.04249214,
+      "Delta_pp_num": -0.01760378,
+      "DeltaShares_num": -118269.99005001079,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IMB",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.0409347,
+      "Delta_pp_num": -0.012502770000000003,
+      "DeltaShares_num": -52220.022018101736,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MA1",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.03941177,
+      "Delta_pp_num": 2.9849999999997934e-05,
+      "DeltaShares_num": 0.003025597397936508,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FPH",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.03897288,
+      "Delta_pp_num": 0.01104416,
+      "DeltaShares_num": 64968.974651238415,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CMW",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.03824078,
+      "Delta_pp_num": 0.001908260000000002,
+      "DeltaShares_num": 9995.007134296,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GHHF",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.03753698,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DXC",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.03702943,
+      "Delta_pp_num": -0.0021026899999999973,
+      "DeltaShares_num": -2800.998647778797,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DIFF",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.03675765,
+      "Delta_pp_num": 0.0029063300000000056,
+      "DeltaShares_num": 1041.0008465934025,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AKN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.03654709,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MYG",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.03629052,
+      "Delta_pp_num": 0.0008795299999999964,
+      "DeltaShares_num": 1032.0092171178985,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NDQ",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.03618679,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DXN",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.03477557,
+      "Delta_pp_num": -0.001927070000000003,
+      "DeltaShares_num": -7310.99912221072,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CRS",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.03453609,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TDO",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.03453257,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KSL",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.03356975,
+      "Delta_pp_num": -0.0034909299999999963,
+      "DeltaShares_num": -10294.003974970794,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KYP",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.03257155,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IVV",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.03082484,
+      "Delta_pp_num": 0.014277059999999998,
+      "DeltaShares_num": 30569.990108968792,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KMD",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.02920384,
+      "Delta_pp_num": -0.01640112,
+      "DeltaShares_num": -11805.0057684624,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WCE",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.02849902,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SLS",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.02833115,
+      "Delta_pp_num": 0.0014407399999999994,
+      "DeltaShares_num": 2489.994059056,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IOO",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.02753895,
+      "Delta_pp_num": -0.00012509999999999952,
+      "DeltaShares_num": 0.0008192280001821928,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MEZ",
+      "Sector": "Utilities",
+      "PctShort_pp_num": 0.02749081,
+      "Delta_pp_num": -0.0005179899999999994,
+      "DeltaShares_num": -6871.974478818884,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CAY",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.02682649,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FDR",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.02650065,
+      "Delta_pp_num": -0.07284017,
+      "DeltaShares_num": -403717.00424064486,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBU33",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.0263245,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EHL",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.02611791,
+      "Delta_pp_num": 0.004902280000000002,
+      "DeltaShares_num": 25071.016930077632,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "OCC",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.02584311,
+      "Delta_pp_num": 0.0001453800000000005,
+      "DeltaShares_num": 396.00597705179825,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CRED",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.02516777,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WLE",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.02508484,
+      "Delta_pp_num": 0.00795947,
+      "DeltaShares_num": 129093.06779575057,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FND",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.02481366,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ILT",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.02463665,
+      "Delta_pp_num": -0.006574969999999999,
+      "DeltaShares_num": -5984.9969556545,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KGL",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.02402334,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ESR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.02366691,
+      "Delta_pp_num": -0.021181600000000002,
+      "DeltaShares_num": -511000.0158518392,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MFF",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.02359374,
+      "Delta_pp_num": -0.006436510000000003,
+      "DeltaShares_num": -38442.98765982251,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PAC",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.02302105,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BIO",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 0.02253879,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SHA",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.02209208,
+      "Delta_pp_num": -0.0016956800000000015,
+      "DeltaShares_num": -1441.0001911424006,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBI30",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.02188184,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBU28",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.02164348,
+      "Delta_pp_num": 0.0008760899999999995,
+      "DeltaShares_num": 4030.01400000001,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "XCLWBL",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.02162252,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBW30",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.02145923,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MXT",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.02134908,
+      "Delta_pp_num": 0.003299029999999998,
+      "DeltaShares_num": 40462.9970191335,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "QPON",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.02090367,
+      "Delta_pp_num": -0.03311181,
+      "DeltaShares_num": -31994.008273295996,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RAC",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.0200715,
+      "Delta_pp_num": 0.01019145,
+      "DeltaShares_num": 19964.000626820998,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ATH",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.01963903,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HPG",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.01952786,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ANX",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.01939349,
+      "Delta_pp_num": -0.03332317,
+      "DeltaShares_num": -581017.8962798635,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TTTDA",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01923777,
+      "Delta_pp_num": -0.07509955,
+      "DeltaShares_num": -1341993.957603727,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ILB",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01908067,
+      "Delta_pp_num": -0.055995109999999994,
+      "DeltaShares_num": -7200.000348511399,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBW34",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01889041,
+      "Delta_pp_num": -0.002130139999999999,
+      "DeltaShares_num": -6220.008800000003,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DACE",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01789352,
+      "Delta_pp_num": 0.01541043,
+      "DeltaShares_num": 59649.0119447928,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BSUB",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01748196,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MM1",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.01686583,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VR1",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.01680649,
+      "Delta_pp_num": 0.00021072999999999925,
+      "DeltaShares_num": 5742.920151061611,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EOL",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.01668961,
+      "Delta_pp_num": -0.0004711899999999998,
+      "DeltaShares_num": -183.00324594749964,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EXR",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.01658863,
+      "Delta_pp_num": -0.025904709999999997,
+      "DeltaShares_num": -517417.06512819044,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SYL",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.016092,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "OFX",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.01589869,
+      "Delta_pp_num": 0.0004089699999999998,
+      "DeltaShares_num": 952.0010039932022,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VGS",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01575826,
+      "Delta_pp_num": 0.0012128499999999997,
+      "DeltaShares_num": 1849.9907394934962,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GBM",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.0157057,
+      "Delta_pp_num": 0.0020605399999999996,
+      "DeltaShares_num": 5056.986190138203,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AT4",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01561191,
+      "Delta_pp_num": -0.0005861900000000003,
+      "DeltaShares_num": -16866.01824677986,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BNDS",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01469905,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBU31",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01419316,
+      "Delta_pp_num": -0.000857140000000001,
+      "DeltaShares_num": -4259.9858000000095,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KYN",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01336249,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PC2",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01258733,
+      "Delta_pp_num": 0.00160393,
+      "DeltaShares_num": 4409.0032231037,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GLDN",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.0124738,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CRI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.01237245,
+      "Delta_pp_num": -0.01947178,
+      "DeltaShares_num": -590151.8952397087,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HM1",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.0117948,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ALY",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.01139893,
+      "Delta_pp_num": -0.0017316199999999997,
+      "DeltaShares_num": -20572.966064147186,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VYS",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.01139432,
+      "Delta_pp_num": -0.0028351699999999997,
+      "DeltaShares_num": -17062.04308020159,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CGS",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.01127174,
+      "Delta_pp_num": -0.0005688599999999992,
+      "DeltaShares_num": -982.0026300575992,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FDV",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.01116031,
+      "Delta_pp_num": -0.0007558700000000005,
+      "DeltaShares_num": -3299.9995970759046,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SK1",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01113664,
+      "Delta_pp_num": 0.00442474,
+      "DeltaShares_num": 4940.991583791199,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PBH",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 0.01097424,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RYM",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.01078223,
+      "Delta_pp_num": -4.900000000005594e-07,
+      "DeltaShares_num": -4.977152342398767,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CMA",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01077594,
+      "Delta_pp_num": -0.0008936300000000012,
+      "DeltaShares_num": -1228.0018158565017,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BMC",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01048599,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LFT",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.01037063,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MMA",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00992342,
+      "Delta_pp_num": -0.0004403299999999992,
+      "DeltaShares_num": -1603.988069885294,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NYR",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.00983777,
+      "Delta_pp_num": 0.004222729999999999,
+      "DeltaShares_num": 10972.998013151198,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "G50",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00927349,
+      "Delta_pp_num": -0.010850440000000001,
+      "DeltaShares_num": -27041.007594388,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TGN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00918753,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WGN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.0078304,
+      "Delta_pp_num": 0.004331069999999999,
+      "DeltaShares_num": 8695.989044478,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AFI",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00755534,
+      "Delta_pp_num": -0.0003181100000000008,
+      "DeltaShares_num": -3887.9272693326056,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CUF",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00709543,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RNU",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00695289,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GSBU32",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00694915,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GCI",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00650598,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AIZ",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.00605357,
+      "Delta_pp_num": -0.00029837000000000006,
+      "DeltaShares_num": -9647.979315346194,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BLS",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00589039,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ATX",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.00586331,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TTT",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00531432,
+      "Delta_pp_num": 0.00117569,
+      "DeltaShares_num": 21302.955176777803,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TBN",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.00512789,
+      "Delta_pp_num": 1.2750000000000608e-05,
+      "DeltaShares_num": 167.04657299999963,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SGC",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00483594,
+      "Delta_pp_num": -0.02761062,
+      "DeltaShares_num": -51310.9919672808,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VDHG",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00461119,
+      "Delta_pp_num": -0.015360739999999998,
+      "DeltaShares_num": -8381.0009929536,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "QUAL",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00456497,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CVV",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00424313,
+      "Delta_pp_num": 0.00022890000000000063,
+      "DeltaShares_num": 1279.0074952620016,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PPC",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.00409843,
+      "Delta_pp_num": -0.00049964,
+      "DeltaShares_num": -2351.033656113599,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VGL",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.0039772,
+      "Delta_pp_num": -2.2149999999999427e-05,
+      "DeltaShares_num": -53.00244727149766,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ANG",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.00335606,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BPM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00334986,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BIS",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00331811,
+      "Delta_pp_num": 0.0007534600000000001,
+      "DeltaShares_num": 364.00106936380007,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TACT",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00321641,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LGI",
+      "Sector": "Utilities",
+      "PctShort_pp_num": 0.00317091,
+      "Delta_pp_num": 0.0005384699999999997,
+      "DeltaShares_num": 556.9948434077996,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FFG",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.0031517,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MXI",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.00300004,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BFG",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.00289171,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GML",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00286301,
+      "Delta_pp_num": -0.00772184,
+      "DeltaShares_num": -224698.9636437866,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SNZ",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.00281934,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KTK",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00269401,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HZN",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.0024957,
+      "Delta_pp_num": -0.0024265500000000004,
+      "DeltaShares_num": -43263.073803726,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SGI",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.00232488,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WMC",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.002281,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VAL",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.002236,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AMI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00215608,
+      "Delta_pp_num": 0.00084866,
+      "DeltaShares_num": 14601.061008041594,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CCV",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.00197046,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BOC",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00186156,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GRR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.0018438,
+      "Delta_pp_num": 0.0009523600000000001,
+      "DeltaShares_num": 11022.030824272804,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BB1",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.00182277,
+      "Delta_pp_num": -0.0050253699999999995,
+      "DeltaShares_num": -8861.002447383798,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VTM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00178075,
+      "Delta_pp_num": -0.17392438,
+      "DeltaShares_num": -229912.99981508037,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LYL",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.0017086,
+      "Delta_pp_num": 0.00154755,
+      "DeltaShares_num": 614.9998674629999,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CHW",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00150396,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AHE",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00120019,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EMD",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.0009341,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GDF",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.00091943,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WEC",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.00088988,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PGA1",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00086155,
+      "Delta_pp_num": 0.00074791,
+      "DeltaShares_num": 1006.9910275178999,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ARG",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00085663,
+      "Delta_pp_num": 0.00047788,
+      "DeltaShares_num": 3595.9584822876,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EF2",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00085394,
+      "Delta_pp_num": 4.529999999999996e-05,
+      "DeltaShares_num": 0.00045532060000397223,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "1AI",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.00082971,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ADX",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.00079101,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CAA",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.0007543,
+      "Delta_pp_num": 0.00074774,
+      "DeltaShares_num": 113.9991767194,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FDC",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00068149,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BKY",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.00065137,
+      "Delta_pp_num": -6.834000000000007e-05,
+      "DeltaShares_num": -304.99673392620025,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IGL",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.00063333,
+      "Delta_pp_num": -0.0960368,
+      "DeltaShares_num": -147239.99637079999,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LKE",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00062709,
+      "Delta_pp_num": -0.056470160000000005,
+      "DeltaShares_num": -1452790.9228715634,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AI1",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.00062311,
+      "Delta_pp_num": -7.481000000000002e-05,
+      "DeltaShares_num": -883.0304550276014,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MRZ",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00060354,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BDM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00057494,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "COB",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00055254,
+      "Delta_pp_num": -0.0037449100000000006,
+      "DeltaShares_num": -22000.028678314706,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NZK",
+      "Sector": "Consumer Staples",
+      "PctShort_pp_num": 0.00049672,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VHM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00049171,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SKK",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.00048235,
+      "Delta_pp_num": -0.0008082400000000001,
+      "DeltaShares_num": -59185.06152913961,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ARX",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.00047123,
+      "Delta_pp_num": 0.00044637,
+      "DeltaShares_num": 1544.0056721961,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "XRF",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.00044871,
+      "Delta_pp_num": -0.00030213999999999995,
+      "DeltaShares_num": -437.00111354839987,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PCL",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.00043665,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RAD",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.00042608,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DRE",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.0004213,
+      "Delta_pp_num": -0.0033698300000000003,
+      "DeltaShares_num": -192929.50716000004,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MEU",
+      "Sector": "Energy",
+      "PctShort_pp_num": 0.0004183,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PLY",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 0.00041705,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CCE",
+      "Sector": "Utilities",
+      "PctShort_pp_num": 0.0003934,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SRV",
+      "Sector": "Real Estate",
+      "PctShort_pp_num": 0.00039241,
+      "Delta_pp_num": 0.00032864,
+      "DeltaShares_num": 334.9994732032,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WZR",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.00039136,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SRZ",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00036733,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IOZ",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00036175,
+      "Delta_pp_num": 2.080000000000007e-06,
+      "DeltaShares_num": 0.010279213599915238,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LFG",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.00032576,
+      "Delta_pp_num": -8.497999999999996e-05,
+      "DeltaShares_num": -257.99928,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MRD",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.000325,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NC6",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.00029622,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LED",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00028427,
+      "Delta_pp_num": -0.00271866,
+      "DeltaShares_num": -11065.009408845,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EGR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.0002579,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ARN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.000245,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BCN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00022537,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MME",
+      "Sector": "Financials",
+      "PctShort_pp_num": 0.00019522,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LAC",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00019427,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GGM",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 0.00019131,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IRI",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 0.00018422,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "OSL",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.00017982,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KOV",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.00015091,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ATR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00015072,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DLI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.0001438,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MVP",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 0.00013492,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HAV",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00013024,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SOP",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 0.00011716,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ANO",
+      "Sector": "Materials",
+      "PctShort_pp_num": 0.00010851,
+      "Delta_pp_num": -0.00195486,
+      "DeltaShares_num": -1225.0004883474,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "VKA",
+      "Sector": "Materials",
+      "PctShort_pp_num": 9.363e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "RFG",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 8.22e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FML",
+      "Sector": "Materials",
+      "PctShort_pp_num": 6.875e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "A1M",
+      "Sector": "Materials",
+      "PctShort_pp_num": 6.799e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ART",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 6.679e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AR9",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 5.726e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SLM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 5.597e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DUB",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 5.501e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NMT",
+      "Sector": "Materials",
+      "PctShort_pp_num": 5.4e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AAU",
+      "Sector": "Materials",
+      "PctShort_pp_num": 5.295e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "TET",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 4.786e-05,
+      "Delta_pp_num": -0.00295211,
+      "DeltaShares_num": -1171.9997146087999,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ZEO",
+      "Sector": "Materials",
+      "PctShort_pp_num": 4.525e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "DUR",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 4.253e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ADO",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 4.043e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BOA",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.823e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BWN",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 3.644e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GRE",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.432e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CML",
+      "Sector": "Information Technology",
+      "PctShort_pp_num": 2.973e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BAS",
+      "Sector": "Energy",
+      "PctShort_pp_num": 2.97e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SKT",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 2.175e-05,
+      "Delta_pp_num": -6.088e-05,
+      "DeltaShares_num": -83.9883244872,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KLI",
+      "Sector": "Materials",
+      "PctShort_pp_num": 2.162e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IIQ",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 1.918e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BRK",
+      "Sector": "Energy",
+      "PctShort_pp_num": 1.903e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "AIM",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.427e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "BNL",
+      "Sector": "Energy",
+      "PctShort_pp_num": 1.219e-05,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CUP",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 7.74e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PTR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 7.08e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EMP",
+      "Sector": "Energy",
+      "PctShort_pp_num": 6.13e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "WAM",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 6.01e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "SHN",
+      "Sector": "Materials",
+      "PctShort_pp_num": 4.89e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "JYC",
+      "Sector": "Consumer Discretionary",
+      "PctShort_pp_num": 3.37e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "KZR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.21e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MCY",
+      "Sector": "Utilities",
+      "PctShort_pp_num": 2.92e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "HCL",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 2.12e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ENR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.97e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "IME",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 1.84e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "NGX",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.77e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "STM",
+      "Sector": "Materials",
+      "PctShort_pp_num": 1.41e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "FMR",
+      "Sector": "Communication Services",
+      "PctShort_pp_num": 1.34e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ILA",
+      "Sector": "Health Care",
+      "PctShort_pp_num": 1.27e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "CLX",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.23e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "JNS",
+      "Sector": "Utilities",
+      "PctShort_pp_num": 1.01e-06,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "EFE",
+      "Sector": "Materials",
+      "PctShort_pp_num": 7.7e-07,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "OEC",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 5.6e-07,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ENP",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 3.7e-07,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "MYE",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3.2e-07,
+      "Delta_pp_num": -0.0005216,
+      "DeltaShares_num": -1618.0159687680004,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "PET",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 3.2e-07,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LSA",
+      "Sector": "Materials",
+      "PctShort_pp_num": 2.7e-07,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "LIS",
+      "Sector": "Industrials",
+      "PctShort_pp_num": 1.6e-07,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GA8",
+      "Sector": "Unknown",
+      "PctShort_pp_num": 1.4e-07,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "ODE",
+      "Sector": "Materials",
+      "PctShort_pp_num": 5e-08,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    },
+    {
+      "Code": "GPR",
+      "Sector": "Materials",
+      "PctShort_pp_num": 3e-08,
+      "Delta_pp_num": 0.0,
+      "DeltaShares_num": 0.0,
+      "DaysToCover": 0.0,
+      "ADV": 0.0,
+      "Date": "2026-12-08"
+    }
+  ]
+}
